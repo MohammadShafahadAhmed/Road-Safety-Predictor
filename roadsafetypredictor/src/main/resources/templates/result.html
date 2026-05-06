@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Prediction Result 🚦</h2>
+
+<p>Risk Score: <span th:text="${result.riskScore}"></span></p>
+<p>Risk Level: <span th:text="${result.riskLevel}"></span></p>
+
+<a href="/">Go Back</a>
+
+</body>
+</html>

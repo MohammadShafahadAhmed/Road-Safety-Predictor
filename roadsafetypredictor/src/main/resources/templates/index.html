@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Road Safety Predictor</title>
+</head>
+<body>
+
+<h2>Road Safety Predictor 🚦</h2>
+
+<form th:action="@{/predict}" method="post" th:object="${riskRequest}">
+
+    Traffic Level (1-10):
+    <input type="number" th:field="*{traffic}" required><br><br>
+
+    Weather Condition (1-10):
+    <input type="number" th:field="*{weather}" required><br><br>
+
+    Time Factor (1-10):
+    <input type="number" th:field="*{time}" required><br><br>
+
+    <button type="submit">Predict Risk</button>
+</form>
+
+</body>
+</html>
